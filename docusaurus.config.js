@@ -93,7 +93,7 @@ const config = {
       ],
       announcementBar: {
         id: `hello-bar`,
-        content: `🎉️ Meet us in Atlanta for KubeCon + CloudNativeCon North America · Nov 10-13 ·<b><a target="_blank" href="https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/register/?utm_source=contribute-cncf-io&utm_medium=subpage&utm_campaign=10608228-KubeCon-NA-2025&utm_content=hello-bar">Register Today!</b> 🥳️`,
+        content: `🎉️ Meet us in Amesterdan for KubeCon + CloudNativeCon Europe · March 23-26 ·<b><a target="_blank" href="https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/register/?utm_source=contribute-cncf-io&utm_medium=subpage&utm_campaign=10608228-KubeCon-EU-2026&utm_content=hello-bar">Register Today!</b> 🥳️`,
         backgroundColor: 'rgb(1, 117, 228)', // Defaults to `#fff`
         textColor: '#fff', // Defaults to `#000`
       },
